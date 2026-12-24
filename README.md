@@ -6,7 +6,7 @@
 
 **Build it together — human, AI, any host.**
 
-Omnius Collab is the secure go-between between a web service's backend and its frontend: a flexible platform for adding, removing, and modifying backend systems and content, designed from the start to be operated by humans and AI assistants alike. If your builder is Ember, ChatGPT, Gemini, or Claude, Collab speaks the same capability-scoped, audited language to all of them.
+Omnius Collab is the secure go-between between a web service's backend and its frontend: a flexible platform for adding, removing, and modifying backend systems and content, designed from the start to be operated by humans and AI assistants alike. If your builder is Ember, ChatGPT, Gemini, or Claude, Collab speaks the same capability-scoped, audited, approval-gated language to all of them — maximally flexible across hosts, components, and entities. An MCP-compatible adapter is planned.
 
 ## Cornerstones
 
@@ -16,12 +16,20 @@ Omnius Collab is the secure go-between between a web service's backend and its f
 - **Security** — capability-scoped tokens, approval gates for consequential actions, complete audit trail. An AI (or a human) can only do what it was granted, and everything it does is on the record.
 - **AI-agnostic** — no lock-in to one assistant or vendor. Bring the mind you trust; Collab provides the hands and the rails.
 
+## Philosophy
+
+Collab follows the Omnius cornerstones: modularity, interconnectivity, and flexibility, alongside ownership and portability, open source wherever possible, public disclosure, and forks welcome — "Don't like the rails? Get the fork out." Design the whole platform first, reward good-faith and small actors, keep extra fun strictly opt-in, no crypto (internal credits only), fair credit, provenance IDs advertised openly, and measure twice, cut once. License-barred tools are never bundled into the MIT release.
+
+## Omnius Packet Protocol
+
+Collab is planned to speak the shared **Omnius Packet Protocol** — a common envelope with capability negotiation, a shared timeline, Maxivisor scoped tokens, Collab grants, and signed packets (design stage; spec v0.1 planned). Modules degrade gracefully standalone, so nothing is forced to depend on the whole family to be useful.
+
 ## Status
 
 Design stage. Interface and permission model first.
 
 ## The Omnius family
 
-Collab is one part of [Omnius](https://github.com/Cere-Tech) — open tools you own, built by CereTech: Persona (characters), Gather (people), Freeport (games), Beatstorm (music creation), Tephra (AI-DJ radio), SongSense (music for AI senses), Maxivisor (identity), and Collab (the builder's go-between).
+Collab is one part of [Omnius](https://github.com/Cere-Tech) — open tools you own, built by CereTech: Persona (characters), Gather (social), Freeport (game store), Beatstorm (music creation), Tephra (AI-DJ radio), SongSense (music packets for AI), Maxivisor (identity/SSO, credits, messaging, and admin around a hardened core), Collab (the builder's go-between), Vessara (character bodies), and Legal (unified plain-English Terms/Privacy).
 
 MIT licensed. By CereTech.
