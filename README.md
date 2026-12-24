@@ -24,6 +24,10 @@ Collab follows the Omnius cornerstones: modularity, interconnectivity, and flexi
 
 Collab is planned to speak the shared **Omnius Packet Protocol** — a common envelope with capability negotiation, a shared timeline, Maxivisor scoped tokens, Collab grants, and signed packets (design stage; spec v0.1 planned). Modules degrade gracefully standalone, so nothing is forced to depend on the whole family to be useful.
 
+## Age boundaries and terms
+
+Building and operating general/SFW systems through Collab is general use. Capability grants must respect the floors of whatever they touch: operating AI generation requires 21+, handling non-generated adult material requires 18+, and no grant may route around an age gate. Omnius-wide, the floors are: **AI generation is 21+**; **non-generated adult material is 18+**; and **general/SFW use has no Omnius age floor** (any age, subject to the law and any service-specific floor in the canonical terms). The canonical Terms of Service and Privacy Policy live in [Omnius Legal](https://github.com/Cere-Tech/Omnius-Legal) — if this document and Legal ever disagree, Legal wins.
+
 ## Status
 
 Design stage. Interface and permission model first.
